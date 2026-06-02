@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+dist/
+build/
+build_lazy/
+build_full/
+FloatNote_Full/
+nuitka_out/
+*.spec
+dist_package/
+FloatNote.zip
+FloatNote_Full.zip

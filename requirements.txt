@@ -1,0 +1,3 @@
+# 浮笔 FloatNote - 依赖清单
+pystray>=0.19
+pillow>=9.0
